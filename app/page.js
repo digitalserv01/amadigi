@@ -19,7 +19,7 @@ export default function Home() {
 
                 <a className="navbar-brand js-scroll-trigger" href="#page-top">
                     <span className="d-none d-lg-block">
-                        <img className="img-fluid img-profile rounded-circle mx-auto mb-2" alt="Abdenour TEGGOUR" src="/wp-content/themes/flatsome/myhomepage/img/profile.webp" />
+                        <img className="img-fluid img-profile rounded-circle mx-auto mb-2" alt="Alexandre Chan" src="/wp-content/themes/flatsome/myhomepage/img/profile.webp" />
                     </span>
                 </a>
 
@@ -56,7 +56,7 @@ export default function Home() {
                     <div className="my-auto white">
                         <div className="subheading mb-0">
                             <span className="white" style={{ fontSize: '33px', fontWeight: 300, height: '46px' }}>
-                                Abdenour TEGGOUR
+                                Alexandre Chan
                             </span>
                         </div>
 
